@@ -1,9 +1,9 @@
-theme = light:Catppuccin Latte,dark:Catppuccin Macchiato
+theme = light:Rose Pine Dawn,dark:Rose Pine
 font-size = 9
 shell-integration-features = no-cursor
 window-show-tab-bar = auto
 mouse-hide-while-typing = true
 window-decoration = none
 window-padding-color = extend
-adjust-cursor-thickness = 3
+adjust-cursor-thickness = 2
 
