@@ -1,5 +1,5 @@
 theme = light:Catppuccin Latte,dark:Catppuccin Mocha
-font-size = 9
+font-size = 8
 shell-integration-features = no-cursor
 window-show-tab-bar = auto
 mouse-hide-while-typing = true
