@@ -1,4 +1,4 @@
-theme = light:Rose Pine Dawn,dark:Rose Pine
+theme = light:Catppuccin Latte,dark:Catppuccin Mocha
 font-size = 9
 shell-integration-features = no-cursor
 window-show-tab-bar = auto
